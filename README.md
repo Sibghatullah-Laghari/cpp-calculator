@@ -15,7 +15,7 @@ This is a simple command-line calculator program written in C++. It performs bas
 3. Follow the prompts to enter numbers and select an operation.
 
 ## Example
-Enter your first number: 5 Enter your second number: 3 Enter the operation (+, -, *, or /): + Result: 8
+Enter your first number: 5 Enter your second number: 3 Enter the operation (+, -, *, or /): + Result: 8.
 
 
 
